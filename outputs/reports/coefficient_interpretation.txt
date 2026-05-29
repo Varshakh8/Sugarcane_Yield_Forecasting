@@ -1,0 +1,13 @@
+Coefficient Interpretation (Tuned Ridge with Polynomial Features)
+================================================================
+Best Parameters: {'model__alpha': 100.0, 'poly__degree': 1}
+
+How to explain in viva:
+1. Feature with larger absolute coefficient contributes more to yield prediction.
+2. Interaction terms (e.g., rainfall x sunshine_hours) show combined effects.
+3. Very high polynomial flexibility can overfit training data.
+4. Ridge shrinks coefficients and controls overfitting, improving generalization.
+
+temperature: 0.221030
+sunshine_hours: 0.173949
+rainfall: -0.137306

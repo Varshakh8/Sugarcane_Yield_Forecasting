@@ -1,0 +1,47 @@
+{
+  "test_metrics": [
+    {
+      "r2": -0.14305081516406148,
+      "mae": 3.780543965619813,
+      "rmse": 3.7954311873758244,
+      "model": "ridge_tuned"
+    },
+    {
+      "r2": -0.4753857164913817,
+      "mae": 3.539700001800398,
+      "rmse": 4.312023711910987,
+      "model": "poly_deg3_linear"
+    },
+    {
+      "r2": -0.8734215117491972,
+      "mae": 3.866967283189865,
+      "rmse": 4.8589911094608125,
+      "model": "poly_deg2_linear"
+    },
+    {
+      "r2": -1.1393398778722812,
+      "mae": 4.792868352417017,
+      "rmse": 5.192401256729432,
+      "model": "linear_baseline"
+    },
+    {
+      "r2": -1.2797371434507414,
+      "mae": 4.818833930037812,
+      "rmse": 5.360073446356675,
+      "model": "ridge_poly"
+    }
+  ],
+  "cross_validation_r2": {
+    "linear_baseline": -76.01854410267923,
+    "poly_deg2_linear": -72.07877930479746,
+    "poly_deg3_linear": -110.97695304777726,
+    "ridge_poly": -6.137586510819145,
+    "ridge_tuned": -0.5695340608221617
+  },
+  "residual_analysis": {
+    "residual_mean": -0.3358351115066398,
+    "residual_std": 3.780543965619813,
+    "shapiro_stat": NaN,
+    "shapiro_p_value": NaN
+  }
+}
